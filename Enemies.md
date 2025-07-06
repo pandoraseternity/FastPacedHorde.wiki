@@ -1,9 +1,9 @@
 Walker/Sprinter:
 Your typical zombies that come in hordes. The Walker has low speed while the Sprinter has moderate speed.
-Tips:
-A single parry from the feedbacker will kill them instantly.
-Headshots deal 3x damage
-Explosives can easily deal with them in groups due to their low health.
+\nTips:
+\nA single parry from the feedbacker will kill them instantly.
+\nHeadshots deal 3x damage
+\nExplosives can easily deal with them in groups due to their low health.
 
 Exploder:
 A genetically modified zombie with the ability to explode near enemies.
